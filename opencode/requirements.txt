@@ -1,0 +1,6 @@
+requests
+pytest
+pytest-mock
+requests-mock
+ruff
+mypy
